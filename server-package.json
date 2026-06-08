@@ -1,0 +1,14 @@
+{
+  "name": "closet-backend",
+  "version": "1.0.0",
+  "description": "电子衣橱后端服务器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  }
+}

@@ -1,0 +1,157 @@
+﻿import os
+BASE = 'src/components/clothes/intake'
+os.makedirs(BASE, exist_ok=True)
+
+# Chinese text with unicode escapes
+CH = {
+    'upload': 
+"
+\u4e0a\u4f20
+"
+,
+    'recog': 
+"
+\u8bc6\u522b
+"
+,
+    'confirm': 
+"
+\u786e\u8ba4
+"
+,
+    'done': 
+"
+\u5b8c\u6210
+"
+,
+    'upper': 
+"
+\u4e0a\u88c5
+"
+,
+    'spring': 
+"
+\u6625\u79cb
+"
+,
+    'unknown': 
+"
+\u672a\u77e5\u670d\u88c5
+"
+,
+    'other': 
+"
+\u5176\u4ed6
+"
+,
+    'mid': 
+"
+\u8863\u67dc\u4e2d\u5c42
+"
+,
+    'loading': 
+"
+\u6b63\u5728\u52a0\u8f7d AI \u6a21\u578b...
+"
+,
+    'hub': 
+"
+\u6b63\u5728\u4ece HuggingFace Hub \u4e0b\u8f7d...
+"
+,
+    'click': 
+"
+\u70b9\u51fb\u4e0a\u4f20
+"
+,
+    'or': 
+"
+\u6216
+"
+,
+    'drag': 
+"
+\u62d6\u62fd\u6587\u4ef6
+"
+,
+    'paste': 
+"
+\u7c98\u8d34\u56fe\u7247
+"
+,
+    'title': 
+"
+\u628a\u8863\u670d\u4ea4\u7ed9\u6211\u5e2e\u4f60\u6574\u7406
+"
+,
+    'desc': 
+"
+\u4e0a\u4f20\u7167\u7247\uff0cAI \u81ea\u52a8\u8bc6\u522b\u8863\u7269\u7c7b\u522b\u3001\u989c\u8272\u5e76\u53bb\u9664\u80cc\u666f
+"
+,
+    'fail': 
+"
+AI \u6a21\u578b\u52a0\u8f7d\u5931\u8d25
+"
+,
+    'fail_desc': 
+"
+\u7cfb\u7edf\u5c06\u4f7f\u7528\u57fa\u7840\u56fe\u50cf\u5206\u6790\uff0c\u8bc6\u522b\u51c6\u786e\u7387\u53ef\u80fd\u8f83\u4f4e\u3002\u60a8\u53ef\u4ee5\u5c1d\u8bd5\u5237\u65b0\u9875\u9762\u91cd\u65b0\u52a0\u8f7d\u3002
+"
+,
+    'recog_done': 
+"
+\u8bc6\u522b\u5b8c\u6210\uff0c\u770b\u770b\u5bf9\u4e0d\u5bf9\uff1f
+"
+,
+    'conf': 
+"
+\u8bc6\u522b\u7f6e\u4fe1\u5ea6\uff1a
+"
+,
+    'retry': 
+"
+\u91cd\u8bd5
+"
+,
+    'save': 
+"
+\u786e\u8ba4\u4fdd\u5b58
+"
+,
+    'ai_detail': 
+"
+AI \u8bc6\u522b\u8be6\u60c5
+"
+,
+    'ai_thinks': 
+"
+AI \u8ba4\u4e3a\u8fd9\u4ef6\u8863\u7269\u662f\uff1a
+"
+,
+    'name': 
+"
+\u540d\u79f0
+"
+,
+    'category': 
+"
+\u7c7b\u522b
+"
+,
+    'color': 
+"
+\u989c\u8272
+"
+,
+    'temp': 
+"
+\u9002\u5b9c\u6e29\u5ea6
+"
+,
+    'loc': 
+"
+\u6536\u7eb3\u4f4d\u7f6e
+"
+,
+}
