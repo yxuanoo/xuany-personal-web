@@ -1,0 +1,4 @@
+*.h5 filter=lfs diff=lfs merge=lfs -text
+*.onnx filter=lfs diff=lfs merge=lfs -text
+public/models/rmbg-1.4.onnx/ filter=lfs diff=lfs merge=lfs -text
+public/models/rmbg-1.4.onnx filter=lfs diff=lfs merge=lfs -text
